@@ -1,0 +1,7 @@
+config.py 
+
+BOT_TOKEN = "8678718640:AAGlhPTKPfreRs2OMnHAqUC3twrv3WplRMg"
+
+ADMIN_ID = 0
+
+
